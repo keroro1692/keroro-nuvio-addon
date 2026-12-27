@@ -1,0 +1,12 @@
+{
+  "name": "keroro-nuvio-addon",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Catálogo Nuvio para fuentes de Keroro autorizadas",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
