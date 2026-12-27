@@ -1,0 +1,49 @@
+{
+  "id": "com.keroro.nuvio.catalog",
+  "version": "0.1.0",
+  "name": "Keroro Nuvio",
+  "description": "Catálogo de episodios de Keroro. Reproducción habilitada solo para fuentes autorizadas.",
+  "types": [
+    "series"
+  ],
+  "idPrefixes": [
+    "keroro:"
+  ],
+  "resources": [
+    "catalog",
+    {
+      "name": "meta",
+      "types": [
+        "series"
+      ],
+      "idPrefixes": [
+        "keroro:"
+      ]
+    },
+    {
+      "name": "stream",
+      "types": [
+        "series"
+      ],
+      "idPrefixes": [
+        "keroro:"
+      ]
+    }
+  ],
+  "catalogs": [
+    {
+      "type": "series",
+      "id": "keroro-episodios",
+      "name": "Keroro — Episodios",
+      "extra": [
+        {
+          "name": "search"
+        },
+        {
+          "name": "skip"
+        }
+      ],
+      "pageSize": 50
+    }
+  ]
+}
